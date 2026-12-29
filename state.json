@@ -223,7 +223,6 @@
   "C-GN-GN-9105": "7319d81a62fe6de7cbdea45dea849a9a",
   "C-GN-GN-91052": "264f50e18bc79cffc4f093f2b26589ed",
   "C-GN-GN-91053": "7f3d3f08dd03f8083fa1805fa9431af4",
-  "C-GN-GN-91059": "24f4133d7e1303bbe969ea63bf4dfb73",
   "C-GN-GN-9106": "8b907ddb9f0eeb20fb801adfa3f75e38",
   "C-GN-GN-91062": "4eef9fc17735456e2af2e85a0b7c5a15",
   "C-GN-GN-91063": "dd9a71c98e3878db773012573640cba1",
@@ -7547,5 +7546,6 @@
   "ZF-TONG01-016": "0b0d88385d989b08ffe968f6945cfb20",
   "ZF-TONG01-033": "61adf56d47ae871dc52453ed826a6685",
   "ZF-TONG01-054": "6b2c6e034c507266de89e3d4a9b5cfad",
-  "เสั้น": "41bc518e5c7465fbf62baf82b07bbead"
+  "เสั้น": "41bc518e5c7465fbf62baf82b07bbead",
+  "C-GN-GN-91059": "33c86ae691cede40c5efbe0922350044"
 }
